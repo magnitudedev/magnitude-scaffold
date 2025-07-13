@@ -4,7 +4,7 @@
   "scripts": {
     "build": "tsc",
     "start": "tsx src/index.ts",
-    "postinstall": "playwright install chromium"
+    "postinstall": "patchright install chromium"
   },
   "dependencies": {
     "dotenv": "^16.5.0",
